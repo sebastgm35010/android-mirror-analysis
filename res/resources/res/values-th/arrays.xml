@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>น.</item>
+        <item>ต.อ.น.</item>
+        <item>ต.อ.</item>
+        <item>ต.อ.ต.</item>
+        <item>ต.</item>
+        <item>ต.ต.ต.</item>
+        <item>ต.ต.</item>
+        <item>ต.ต.น.</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>เหนือ</item>
+        <item>ตะวันออกเฉียงเหนือ</item>
+        <item>ตะวันออก</item>
+        <item>ตะวันออกเฉียงใต้</item>
+        <item>ใต้</item>
+        <item>ตะวันตกเฉียงใต้</item>
+        <item>ตะวันตก</item>
+        <item>ตะวันตกเฉียงเหนือ</item>
+    </array>
+</resources>

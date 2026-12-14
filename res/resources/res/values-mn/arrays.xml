@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>Х</item>
+        <item>ЗХ</item>
+        <item>З</item>
+        <item>ЗӨ</item>
+        <item>Ө</item>
+        <item>БӨ</item>
+        <item>Б</item>
+        <item>БХ</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>хойд</item>
+        <item>зүүн хойд</item>
+        <item>зүүн</item>
+        <item>зүүн өмнөд</item>
+        <item>өмнөд</item>
+        <item>баруун өмнөд</item>
+        <item>баруун</item>
+        <item>баруун хойд</item>
+    </array>
+</resources>

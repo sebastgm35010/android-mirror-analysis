@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>ჩრდ.</item>
+        <item>დას-აღმ.</item>
+        <item>აღმ.</item>
+        <item>სამხ-აღმ.</item>
+        <item>სამხ.</item>
+        <item>სამხ-დას.</item>
+        <item>დას.</item>
+        <item>ჩრდ-დას.</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>ჩრდილოეთი</item>
+        <item>ჩრდილო-აღმოსავლეთი</item>
+        <item>აღმოსავლეთი</item>
+        <item>სამხრეთ-აღმოსავლეთი</item>
+        <item>სამხრეთი</item>
+        <item>სამხრეთ-დასავლეთი</item>
+        <item>დასავლეთი</item>
+        <item>ჩრდილო-დასავლეთი</item>
+    </array>
+</resources>

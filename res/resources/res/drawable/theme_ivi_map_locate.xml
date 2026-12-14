@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_enabled="false"
+        android:drawable="@drawable/theme_ivi_googlemap_ic_locate"/>
+    <item
+        android:state_enabled="true"
+        android:drawable="@drawable/theme_ivi_googlemap_ic_unlocate"/>
+</selector>

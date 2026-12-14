@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/navigationExpandedNotificationLayout"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    style="@android:style/TextAppearance.StatusBar.EventContent">
+    <include layout="@layout/mapbox_notification_navigation_collapsed"/>
+    <TextView
+        android:textColor="@android:color/white"
+        android:gravity="center_vertical"
+        android:id="@+id/endNavigationBtn"
+        android:paddingBottom="@dimen/mapbox_notification_padding"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="56dp"
+        android:layout_marginTop="8dp"
+        android:drawablePadding="8dp"
+        android:textAllCaps="true"
+        android:drawableStart="@drawable/mapbox_ic_close"
+        android:paddingStart="@dimen/mapbox_notification_padding"
+        android:paddingEnd="@dimen/mapbox_notification_padding"
+        android:layout_marginStart="56dp"/>
+</LinearLayout>

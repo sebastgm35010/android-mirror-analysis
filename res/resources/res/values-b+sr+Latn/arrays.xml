@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>V</item>
+        <item>G</item>
+        <item>D</item>
+        <item>Đ</item>
+        <item>E</item>
+        <item>Ž</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>S</item>
+        <item>SI</item>
+        <item>I</item>
+        <item>JI</item>
+        <item>J</item>
+        <item>JZ</item>
+        <item>Z</item>
+        <item>SZ</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>sever</item>
+        <item>severoistok</item>
+        <item>istok</item>
+        <item>jugoistok</item>
+        <item>jug</item>
+        <item>jugozapad</item>
+        <item>zapad</item>
+        <item>severozapad</item>
+    </array>
+</resources>

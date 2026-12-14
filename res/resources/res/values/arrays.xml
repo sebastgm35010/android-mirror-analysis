@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="DISTANCE_UNIT_ENTRIES">
+        <item>@string/UNITS_AUTOMATIC</item>
+        <item>@string/UNITS_METRIC</item>
+        <item>@string/UNITS_IMPERIAL</item>
+    </array>
+    <array name="array_filter">
+        <item>@string/filter_time</item>
+        <item>@string/filter_rating</item>
+        <item>@string/filter_likes</item>
+    </array>
+    <array name="buy_mapbox_info">
+        <item>@string/buy_mapbox_info_1</item>
+        <item>@string/buy_mapbox_info_2</item>
+        <item>@string/buy_mapbox_info_3</item>
+        <item>@string/buy_mapbox_info_4</item>
+    </array>
+    <array name="buy_mapbox_spotify_info">
+        <item>@string/buy_mapbox_spotify_info_1</item>
+        <item>@string/buy_mapbox_spotify_info_2</item>
+        <item>@string/buy_mapbox_spotify_info_3</item>
+        <item>@string/buy_mapbox_spotify_info_4</item>
+        <item>@string/buy_mapbox_spotify_info_5</item>
+    </array>
+    <array name="buy_spotify_info">
+        <item>@string/buy_spotify_info_1</item>
+        <item>@string/buy_spotify_info_2</item>
+        <item>@string/buy_spotify_info_3</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>N</item>
+        <item>NE</item>
+        <item>E</item>
+        <item>SE</item>
+        <item>S</item>
+        <item>SW</item>
+        <item>W</item>
+        <item>NW</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>north</item>
+        <item>northeast</item>
+        <item>east</item>
+        <item>southeast</item>
+        <item>south</item>
+        <item>southwest</item>
+        <item>west</item>
+        <item>northwest</item>
+    </array>
+    <array name="upload_probability_array">
+        <item>@string/upload_probability_array_1</item>
+        <item>@string/upload_probability_array_2</item>
+        <item>@string/upload_probability_array_3</item>
+    </array>
+    <array name="upload_type_array">
+        <item>@string/upload_type_array_1</item>
+        <item>@string/upload_type_array_2</item>
+        <item>@string/upload_type_array_3</item>
+        <item>@string/upload_type_array_4</item>
+        <item>@string/upload_type_array_5</item>
+    </array>
+    <array name="vm_text_size_array">
+        <item>0.5</item>
+        <item>1.0</item>
+        <item>1.5</item>
+        <item>2.0</item>
+    </array>
+</resources>

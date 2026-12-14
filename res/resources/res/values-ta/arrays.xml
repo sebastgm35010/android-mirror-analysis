@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>வ</item>
+        <item>வடகிழக்கு</item>
+        <item>கி</item>
+        <item>தென்கிழக்கு</item>
+        <item>தெ</item>
+        <item>தென்மேற்கு</item>
+        <item>மே</item>
+        <item>வடமேற்கு</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>வடக்கு</item>
+        <item>வடகிழக்கு</item>
+        <item>கிழக்கு</item>
+        <item>தென்கிழக்கு</item>
+        <item>தெற்கு</item>
+        <item>தென்மேற்கு</item>
+        <item>மேற்கு</item>
+        <item>வடமேற்கு</item>
+    </array>
+</resources>

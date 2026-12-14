@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>Š</item>
+        <item>ŠR</item>
+        <item>R</item>
+        <item>PR</item>
+        <item>P</item>
+        <item>PV</item>
+        <item>V</item>
+        <item>ŠV</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>šiaurė</item>
+        <item>šiaurės rytai</item>
+        <item>rytai</item>
+        <item>pietryčiai</item>
+        <item>pietūs</item>
+        <item>pietvakariai</item>
+        <item>vakarai</item>
+        <item>šiaurės vakarai</item>
+    </array>
+</resources>

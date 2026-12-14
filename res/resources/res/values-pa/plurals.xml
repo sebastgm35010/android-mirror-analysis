@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ACCESSIBILITY_NAVIGATE_AND_CHECK_IN_WITH_ROUTE">
+        <item quantity="one">ਨੈਵੀਗੇਟ ਕਰੋ, ਰਸਤਾ %d</item>
+        <item quantity="other">ਨੈਵੀਗੇਟ ਕਰੋ, ਰਸਤਾ %d</item>
+    </plurals>
+    <plurals name="BIKESHARING_BIKES_AVAILABLE">
+        <item quantity="one">%d ਸਾਈਕਲ ਉਪਲਬਧ ਹੈ</item>
+        <item quantity="other">%d ਸਾਈਕਲ ਉਪਲਬਧ ਹਨ</item>
+    </plurals>
+    <plurals name="BIKESHARING_DOCKS_AVAILABLE">
+        <item quantity="one">ਸਾਈਕਲ ਖੜ੍ਹੀ ਕਰਨ ਲਈ %d ਡੌਕ ਉਪਲਬਧ ਹੈ</item>
+        <item quantity="other">ਸਾਈਕਲ ਖੜ੍ਹੀ ਕਰਨ ਲਈ %d ਡੌਕ ਉਪਲਬਧ ਹਨ</item>
+    </plurals>
+    <plurals name="COMPASS_ACCESSIBILITY_BEARING">
+        <item quantity="one">ਨਕਸ਼ਾ ਬੈਰਿੰਗ %d ਡਿਗਰੀ।</item>
+        <item quantity="other">ਨਕਸ਼ਾ ਬੈਰਿੰਗ %d ਡਿਗਰੀ।</item>
+    </plurals>
+    <plurals name="DA_DAYS">
+        <item quantity="one">%s ਦਿਨ</item>
+        <item quantity="other">%s ਦਿਨ</item>
+    </plurals>
+    <plurals name="DA_DAYS_ABBREVIATED">
+        <item quantity="one">%s ਦਿਨ</item>
+        <item quantity="other">%s ਦਿਨ</item>
+    </plurals>
+    <plurals name="DA_DAYS_ABBREVIATED_SHORT">
+        <item quantity="one">%s ਦਿਨ</item>
+        <item quantity="other">%s ਦਿਨ</item>
+    </plurals>
+    <plurals name="DA_DAYS_SHORT">
+        <item quantity="one">%s ਦਿਨ</item>
+        <item quantity="other">%s ਦਿਨ</item>
+    </plurals>
+    <plurals name="DA_HOURS">
+        <item quantity="one">%s ਘੰਟਾ</item>
+        <item quantity="other">%s ਘੰਟੇ</item>
+    </plurals>
+    <plurals name="DA_HOURS_ABBREVIATED">
+        <item quantity="one">%s ਘੰਟਾ</item>
+        <item quantity="other">%s ਘੰਟੇ</item>
+    </plurals>
+    <plurals name="DA_HOURS_ABBREVIATED_SHORT">
+        <item quantity="one">%s ਘੰ.</item>
+        <item quantity="other">%s ਘੰ.</item>
+    </plurals>
+    <plurals name="DA_MINUTES">
+        <item quantity="one">%s ਮਿੰਟ</item>
+        <item quantity="other">%s ਮਿੰਟ</item>
+    </plurals>
+    <plurals name="DA_MINUTES_ABBREVIATED">
+        <item quantity="one">%s ਮਿੰ</item>
+        <item quantity="other">%s ਮਿੰ</item>
+    </plurals>
+    <plurals name="DA_MINUTES_ABBREVIATED_SHORT">
+        <item quantity="one">%s ਮਿੰ.</item>
+        <item quantity="other">%s ਮਿੰ.</item>
+    </plurals>
+    <plurals name="DA_MINUTES_BARE_FOLLOWING_HOURS">
+        <item quantity="one">%s</item>
+        <item quantity="other">%s</item>
+    </plurals>
+    <plurals name="DA_SECONDS">
+        <item quantity="one">%s ਸਕਿੰਟ</item>
+        <item quantity="other">%s ਸਕਿੰਟ</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_FOR_X_FEET">
+        <item quantity="one">%1$s ਫੁੱਟ ਤੱਕ ਚੱਲਦੇ ਰਹੋ</item>
+        <item quantity="other">%1$s ਫੁੱਟ ਤੱਕ ਚੱਲਦੇ ਰਹੋ</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_FOR_X_KILOMETERS">
+        <item quantity="one">%1$s ਕਿਲੋਮੀਟਰ ਤੱਕ ਚੱਲਦੇ ਰਹੋ</item>
+        <item quantity="other">%1$s ਕਿਲੋਮੀਟਰ ਤੱਕ ਚੱਲਦੇ ਰਹੋ</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_FOR_X_METERS">
+        <item quantity="one">%1$s ਮੀਟਰ ਤੱਕ ਚੱਲਦੇ ਰਹੋ</item>
+        <item quantity="other">%1$s ਮੀਟਰ ਤੱਕ ਚੱਲਦੇ ਰਹੋ</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_FOR_X_MILES">
+        <item quantity="one">%1$s ਮੀਲ ਤੱਕ ਚੱਲਦੇ ਰਹੋ</item>
+        <item quantity="other">%1$s ਮੀਲ ਤੱਕ ਚੱਲਦੇ ਰਹੋ</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_FOR_X_YARDS">
+        <item quantity="one">%1$s ਗਜ ਤੱਕ ਚੱਲਦੇ ਰਹੋ</item>
+        <item quantity="other">%1$s ਗਜ ਤੱਕ ਚੱਲਦੇ ਰਹੋ</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_ON_ROAD_FOR_X_FEET">
+        <item quantity="one">%1$s ਫੁੱਟ ਤੱਕ %2$s &apos;ਤੇ ਚੱਲਦੇ ਰਹੋ</item>
+        <item quantity="other">%1$s ਫੁੱਟ ਤੱਕ %2$s &apos;ਤੇ ਚੱਲਦੇ ਰਹੋ</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_ON_ROAD_FOR_X_KILOMETERS">
+        <item quantity="one">%1$s ਕਿਲੋਮੀਟਰ ਤੱਕ %2$s &apos;ਤੇ ਚੱਲਦੇ ਰਹੋ</item>
+        <item quantity="other">%1$s ਕਿਲੋਮੀਟਰ ਤੱਕ %2$s &apos;ਤੇ ਚੱਲਦੇ ਰਹੋ</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_ON_ROAD_FOR_X_METERS">
+        <item quantity="one">%1$s ਮੀਟਰ ਤੱਕ %2$s &apos;ਤੇ ਚੱਲਦੇ ਰਹੋ</item>
+        <item quantity="other">%1$s ਮੀਟਰ ਤੱਕ %2$s &apos;ਤੇ ਚੱਲਦੇ ਰਹੋ</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_ON_ROAD_FOR_X_MILES">
+        <item quantity="one">%1$s ਮੀਲ ਤੱਕ %2$s &apos;ਤੇ ਚੱਲਦੇ ਰਹੋ</item>
+        <item quantity="other">%1$s ਮੀਲ ਤੱਕ %2$s &apos;ਤੇ ਚੱਲਦੇ ਰਹੋ</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_ON_ROAD_FOR_X_YARDS">
+        <item quantity="one">%1$s ਗਜ ਤੱਕ %2$s &apos;ਤੇ ਚੱਲਦੇ ਰਹੋ</item>
+        <item quantity="other">%1$s ਗਜ ਤੱਕ %2$s &apos;ਤੇ ਚੱਲਦੇ ਰਹੋ</item>
+    </plurals>
+    <plurals name="DA_SPEECH_IN_X_FEET">
+        <item quantity="one">%1$s ਫੁੱਟ &apos;ਤੇ</item>
+        <item quantity="other">%1$s ਫੁੱਟ &apos;ਤੇ</item>
+    </plurals>
+    <plurals name="DA_SPEECH_IN_X_KILOMETERS">
+        <item quantity="one">%1$s ਕਿਲੋਮੀਟਰ &apos;ਤੇ</item>
+        <item quantity="other">%1$s ਕਿਲੋਮੀਟਰ &apos;ਤੇ</item>
+    </plurals>
+    <plurals name="DA_SPEECH_IN_X_METERS">
+        <item quantity="one">%1$s ਮੀਟਰ &apos;ਤੇ</item>
+        <item quantity="other">%1$s ਮੀਟਰ &apos;ਤੇ</item>
+    </plurals>
+    <plurals name="DA_SPEECH_IN_X_MILES">
+        <item quantity="one">%1$s ਮੀਲ &apos;ਤੇ</item>
+        <item quantity="other">%1$s ਮੀਲ &apos;ਤੇ</item>
+    </plurals>
+    <plurals name="DA_SPEECH_IN_X_YARDS">
+        <item quantity="one">%1$s ਗਜ &apos;ਤੇ</item>
+        <item quantity="other">%1$s ਗਜ &apos;ਤੇ</item>
+    </plurals>
+    <plurals name="DA_SPEED_FORMAT_KILOMETERS_PER_HOUR_EXTENDED">
+        <item quantity="one">%s ਕਿਲੋਮੀਟਰ ਪ੍ਰਤੀ ਘੰਟਾ</item>
+        <item quantity="other">%s ਕਿਲੋਮੀਟਰ ਪ੍ਰਤੀ ਘੰਟਾ</item>
+    </plurals>
+    <plurals name="DA_SPEED_FORMAT_MILES_PER_HOUR_EXTENDED">
+        <item quantity="one">%s ਮੀਲ ਪ੍ਰਤੀ ਘੰਟਾ</item>
+        <item quantity="other">%s ਮੀਲ ਪ੍ਰਤੀ ਘੰਟਾ</item>
+    </plurals>
+    <plurals name="DA_YOUR_DESTINATION_IS_X_FEET_AHEAD">
+        <item quantity="one">ਤੁਹਾਡੀ ਮੰਜ਼ਿਲ %1$s ਫੁੱਟ ਅੱਗੇ ਹੈ</item>
+        <item quantity="other">ਤੁਹਾਡੀ ਮੰਜ਼ਿਲ %1$s ਫੁੱਟ ਅੱਗੇ ਹੈ</item>
+    </plurals>
+    <plurals name="DA_YOUR_DESTINATION_IS_X_KILOMETERS_AHEAD">
+        <item quantity="one">ਤੁਹਾਡੀ ਮੰਜ਼ਿਲ %1$s ਕਿਲੋਮੀਟਰ ਅੱਗੇ ਹੈ</item>
+        <item quantity="other">ਤੁਹਾਡੀ ਮੰਜ਼ਿਲ %1$s ਕਿਲੋਮੀਟਰ ਅੱਗੇ ਹੈ</item>
+    </plurals>
+    <plurals name="DA_YOUR_DESTINATION_IS_X_METERS_AHEAD">
+        <item quantity="one">ਤੁਹਾਡੀ ਮੰਜ਼ਿਲ %1$s ਮੀਟਰ ਅੱਗੇ ਹੈ</item>
+        <item quantity="other">ਤੁਹਾਡੀ ਮੰਜ਼ਿਲ %1$s ਮੀਟਰ ਅੱਗੇ ਹੈ</item>
+    </plurals>
+    <plurals name="DA_YOUR_DESTINATION_IS_X_MILES_AHEAD">
+        <item quantity="one">ਤੁਹਾਡੀ ਮੰਜ਼ਿਲ %1$s ਮੀਲ ਅੱਗੇ ਹੈ</item>
+        <item quantity="other">ਤੁਹਾਡੀ ਮੰਜ਼ਿਲ %1$s ਮੀਲ ਅੱਗੇ ਹੈ</item>
+    </plurals>
+    <plurals name="DA_YOUR_DESTINATION_IS_X_YARDS_AHEAD">
+        <item quantity="one">ਤੁਹਾਡੀ ਮੰਜ਼ਿਲ %1$s ਗਜ ਅੱਗੇ ਹੈ</item>
+        <item quantity="other">ਤੁਹਾਡੀ ਮੰਜ਼ਿਲ %1$s ਗਜ ਅੱਗੇ ਹੈ</item>
+    </plurals>
+    <plurals name="MIDTRIP_UGC_VOTE_REPORTS_COUNT_TEXT">
+        <item quantity="one">%1$d ਰਿਪੋਰਟ</item>
+        <item quantity="other">%1$d ਰਿਪੋਰਟਾਂ</item>
+    </plurals>
+    <plurals name="TRANSIT_NUM_STOPS">
+        <item quantity="one">%d ਅੱਡੇ</item>
+        <item quantity="other">%d ਅੱਡੇ</item>
+    </plurals>
+    <plurals name="TRANSIT_PLUS_NUMBER_OF_ALERTS_TITLE">
+        <item quantity="one">+%d ਅਲਰਟ</item>
+        <item quantity="other">+%d ਅਲਰਟ</item>
+    </plurals>
+    <plurals name="TRANSIT_PLUS_NUMBER_OF_ALERTS_TITLE_CONTENT_DESCRIPTION">
+        <item quantity="one">+ %d ਅਲਰਟ</item>
+        <item quantity="other">+ %d ਅਲਰਟ</item>
+    </plurals>
+    <plurals name="TRANSIT_PLUS_NUMBER_OF_INFORMATION_ITEMS_TITLE">
+        <item quantity="one">+%d ਹੋਰ</item>
+        <item quantity="other">+%d ਹੋਰ</item>
+    </plurals>
+    <plurals name="TRANSIT_PLUS_NUMBER_OF_INFORMATION_ITEMS_TITLE_CONTENT_DESCRIPTION">
+        <item quantity="one">+ %d ਹੋਰ</item>
+        <item quantity="other">+ %d ਹੋਰ</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ਨਵੀਂ ਸੂਚਨਾ</item>
+        <item quantity="other">%d ਨਵੀਆਂ ਸੂਚਨਾਵਾਂ</item>
+    </plurals>
+</resources>

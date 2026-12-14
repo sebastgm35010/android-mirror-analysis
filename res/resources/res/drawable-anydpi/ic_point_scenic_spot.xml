@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="48dp"
+    android:width="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <group
+        android:translateX="-1023"
+        android:translateY="-466">
+        <group
+            android:translateX="1023"
+            android:translateY="466">
+            <path
+                android:fillColor="#ff5500"
+                android:pathData="M 0 0 H 48 V 48 H 0 V 0 Z"
+                android:strokeWidth="1"
+                android:fillAlpha="0"
+                android:fillType="evenOdd"/>
+            <group
+                android:translateX="4"
+                android:translateY="11">
+                <path
+                    android:fillColor="#ffffff"
+                    android:pathData="M31.2646056,8.37219353 C31.3673817,8.29960029 31.4942235,8.27780577 31.6129725,8.31233563 C31.7317215,8.3468655 31.8309745,8.43440397 31.8855676,8.55275704 L31.8855676,8.55275704 L39.4079259,24.8892963 L25.9259259,12.1492963 Z"
+                    android:strokeWidth="1"/>
+                <path
+                    android:fillColor="#ffffff"
+                    android:pathData="M13.1193169,5.01684815 L36.7847916,26.5568287 C37.1236414,26.8652449 37.1483126,27.3899576 36.8398964,27.7288074 C36.682676,27.9015417 36.4599255,28 36.2263546,28 L1.60838311,28 C1.06428035,28 0.623197921,27.5589176 0.623197921,27.0148148 C0.623197921,26.8592119 0.6600554,26.7058218 0.730751943,26.5672063 L11.5785418,5.29782042 C11.8257492,4.81311811 12.4190792,4.62059042 12.9037815,4.86779778 C12.9819433,4.90766178 13.0544295,4.95778857 13.1193169,5.01684815 Z"
+                    android:strokeWidth="1"/>
+                <path
+                    android:fillColor="#ffffff"
+                    android:pathData="M20.7407407,3.62962963 C20.7407407,5.63421872 22.3657813,7.25925926 24.3703704,7.25925926 C26.3749595,7.25925926 28,5.63421872 28,3.62962963 C28,1.62504054 26.3749595,0 24.3703704,0 C22.3657813,0 20.7407407,1.62504054 20.7407407,3.62962963 Z"
+                    android:strokeWidth="1"/>
+            </group>
+        </group>
+    </group>
+</vector>

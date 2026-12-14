@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ACCESSIBILITY_NAVIGATE_AND_CHECK_IN_WITH_ROUTE">
+        <item quantity="one">Pokrenite navigaciju rutom %d</item>
+        <item quantity="few">Pokrenite navigaciju rutom %d</item>
+        <item quantity="other">Pokrenite navigaciju rutom %d</item>
+    </plurals>
+    <plurals name="BIKESHARING_BIKES_AVAILABLE">
+        <item quantity="one">Dostupan je %d bicikl</item>
+        <item quantity="few">Dostupna su %d bicikla</item>
+        <item quantity="other">Dostupno je %d biciklova</item>
+    </plurals>
+    <plurals name="BIKESHARING_DOCKS_AVAILABLE">
+        <item quantity="one">%d mesto za bicikle je dostupno</item>
+        <item quantity="few">%d mesta za bicikle su dostupna</item>
+        <item quantity="other">%d mesta za bicikle je dostupno</item>
+    </plurals>
+    <plurals name="COMPASS_ACCESSIBILITY_BEARING">
+        <item quantity="one">Azimut mape je %d stepen.</item>
+        <item quantity="few">Azimut mape je %d stepena.</item>
+        <item quantity="other">Azimut mape je %d stepeni.</item>
+    </plurals>
+    <plurals name="DA_DAYS">
+        <item quantity="one">%s dan</item>
+        <item quantity="few">%s dana</item>
+        <item quantity="other">%s dana</item>
+    </plurals>
+    <plurals name="DA_DAYS_ABBREVIATED">
+        <item quantity="one">%s d</item>
+        <item quantity="few">%s d</item>
+        <item quantity="other">%s d</item>
+    </plurals>
+    <plurals name="DA_DAYS_ABBREVIATED_SHORT">
+        <item quantity="one">%s d</item>
+        <item quantity="few">%s d</item>
+        <item quantity="other">%s d</item>
+    </plurals>
+    <plurals name="DA_DAYS_SHORT">
+        <item quantity="one">%s dan</item>
+        <item quantity="few">%s dana</item>
+        <item quantity="other">%s dana</item>
+    </plurals>
+    <plurals name="DA_HOURS">
+        <item quantity="one">%s sat</item>
+        <item quantity="few">%s sata</item>
+        <item quantity="other">%s sati</item>
+    </plurals>
+    <plurals name="DA_HOURS_ABBREVIATED">
+        <item quantity="one">%s s</item>
+        <item quantity="few">%s s</item>
+        <item quantity="other">%s s</item>
+    </plurals>
+    <plurals name="DA_HOURS_ABBREVIATED_SHORT">
+        <item quantity="one">%s č</item>
+        <item quantity="few">%s č</item>
+        <item quantity="other">%s č</item>
+    </plurals>
+    <plurals name="DA_MINUTES">
+        <item quantity="one">%s minut</item>
+        <item quantity="few">%s minuta</item>
+        <item quantity="other">%s minuta</item>
+    </plurals>
+    <plurals name="DA_MINUTES_ABBREVIATED">
+        <item quantity="one">%s min</item>
+        <item quantity="few">%s min</item>
+        <item quantity="other">%s min</item>
+    </plurals>
+    <plurals name="DA_MINUTES_ABBREVIATED_SHORT">
+        <item quantity="one">%s min</item>
+        <item quantity="few">%s min</item>
+        <item quantity="other">%s min</item>
+    </plurals>
+    <plurals name="DA_MINUTES_BARE_FOLLOWING_HOURS">
+        <item quantity="one">%s</item>
+        <item quantity="few">%s</item>
+        <item quantity="other">%s</item>
+    </plurals>
+    <plurals name="DA_SECONDS">
+        <item quantity="one">%s sekunde</item>
+        <item quantity="few">%s sekundi</item>
+        <item quantity="other">%s sekundi</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_FOR_X_FEET">
+        <item quantity="one">Nastavite još %1$s stopu</item>
+        <item quantity="few">Nastavite još %1$s stope</item>
+        <item quantity="other">Nastavite još %1$s stopa</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_FOR_X_KILOMETERS">
+        <item quantity="one">Nastavite još %1$s kilometar</item>
+        <item quantity="few">Nastavite još %1$s kilometra</item>
+        <item quantity="other">Nastavite još %1$s kilometara</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_FOR_X_METERS">
+        <item quantity="one">Nastavite još %1$s metar</item>
+        <item quantity="few">Nastavite još %1$s metra</item>
+        <item quantity="other">Nastavite još %1$s metara</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_FOR_X_MILES">
+        <item quantity="one">Nastavite još %1$s milju</item>
+        <item quantity="few">Nastavite još %1$s milje</item>
+        <item quantity="other">Nastavite još %1$s milja</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_FOR_X_YARDS">
+        <item quantity="one">Nastavite još %1$s jard</item>
+        <item quantity="few">Nastavite još %1$s jarda</item>
+        <item quantity="other">Nastavite još %1$s jardi</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_ON_ROAD_FOR_X_FEET">
+        <item quantity="one">Nastavite putem %2$s još %1$s stopu</item>
+        <item quantity="few">Nastavite putem %2$s još %1$s stope</item>
+        <item quantity="other">Nastavite putem %2$s još %1$s stopa</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_ON_ROAD_FOR_X_KILOMETERS">
+        <item quantity="one">Nastavite putem %2$s još %1$s kilometar</item>
+        <item quantity="few">Nastavite putem %2$s još %1$s kilometra</item>
+        <item quantity="other">Nastavite putem %2$s još %1$s kilometara</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_ON_ROAD_FOR_X_METERS">
+        <item quantity="one">Nastavite putem %2$s još %1$s metar</item>
+        <item quantity="few">Nastavite putem %2$s još %1$s metra</item>
+        <item quantity="other">Nastavite putem %2$s još %1$s metara</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_ON_ROAD_FOR_X_MILES">
+        <item quantity="one">Nastavite putem %2$s još %1$s milju</item>
+        <item quantity="few">Nastavite putem %2$s još %1$s milje</item>
+        <item quantity="other">Nastavite putem %2$s još %1$s milja</item>
+    </plurals>
+    <plurals name="DA_SPEECH_CONTINUE_ON_ROAD_FOR_X_YARDS">
+        <item quantity="one">Nastavite putem %2$s još %1$s jard</item>
+        <item quantity="few">Nastavite putem %2$s još %1$s jarda</item>
+        <item quantity="other">Nastavite putem %2$s još %1$s jardi</item>
+    </plurals>
+    <plurals name="DA_SPEECH_IN_X_FEET">
+        <item quantity="one">Za %1$s stopu</item>
+        <item quantity="few">Za %1$s stope</item>
+        <item quantity="other">Za %1$s stopa</item>
+    </plurals>
+    <plurals name="DA_SPEECH_IN_X_KILOMETERS">
+        <item quantity="one">Za %1$s kilometar</item>
+        <item quantity="few">Za %1$s kilometra</item>
+        <item quantity="other">Za %1$s kilometara</item>
+    </plurals>
+    <plurals name="DA_SPEECH_IN_X_METERS">
+        <item quantity="one">Za %1$s metar</item>
+        <item quantity="few">Za %1$s metra</item>
+        <item quantity="other">Za %1$s metara</item>
+    </plurals>
+    <plurals name="DA_SPEECH_IN_X_MILES">
+        <item quantity="one">Za %1$s milju</item>
+        <item quantity="few">Za %1$s milje</item>
+        <item quantity="other">Za %1$s milja</item>
+    </plurals>
+    <plurals name="DA_SPEECH_IN_X_YARDS">
+        <item quantity="one">Za %1$s jard</item>
+        <item quantity="few">Za %1$s jarde</item>
+        <item quantity="other">Za %1$s jardi</item>
+    </plurals>
+    <plurals name="DA_SPEED_FORMAT_KILOMETERS_PER_HOUR_EXTENDED">
+        <item quantity="one">%s kilometar na sat</item>
+        <item quantity="few">%s kilometra na sat</item>
+        <item quantity="other">%s kilometara na sat</item>
+    </plurals>
+    <plurals name="DA_SPEED_FORMAT_MILES_PER_HOUR_EXTENDED">
+        <item quantity="one">%s milja na sat</item>
+        <item quantity="few">%s milje na sat</item>
+        <item quantity="other">%s milja na sat</item>
+    </plurals>
+    <plurals name="DA_YOUR_DESTINATION_IS_X_FEET_AHEAD">
+        <item quantity="one">Odredište je udaljeno %1$s stopu</item>
+        <item quantity="few">Odredište je udaljeno %1$s stope</item>
+        <item quantity="other">Odredište je udaljeno %1$s stopa</item>
+    </plurals>
+    <plurals name="DA_YOUR_DESTINATION_IS_X_KILOMETERS_AHEAD">
+        <item quantity="one">Odredište je udaljeno %1$s kilometar</item>
+        <item quantity="few">Odredište je udaljeno %1$s kilometra</item>
+        <item quantity="other">Odredište je udaljeno %1$s kilometara</item>
+    </plurals>
+    <plurals name="DA_YOUR_DESTINATION_IS_X_METERS_AHEAD">
+        <item quantity="one">Odredište je udaljeno %1$s metar</item>
+        <item quantity="few">Odredište je udaljeno %1$s metra</item>
+        <item quantity="other">Odredište je udaljeno %1$s metara</item>
+    </plurals>
+    <plurals name="DA_YOUR_DESTINATION_IS_X_MILES_AHEAD">
+        <item quantity="one">Odredište je udaljeno %1$s milju</item>
+        <item quantity="few">Odredište je udaljeno %1$s milje</item>
+        <item quantity="other">Odredište je udaljeno %1$s milja</item>
+    </plurals>
+    <plurals name="DA_YOUR_DESTINATION_IS_X_YARDS_AHEAD">
+        <item quantity="one">Odredište je udaljeno %1$s jardu</item>
+        <item quantity="few">Odredište je udaljeno %1$s jarde</item>
+        <item quantity="other">Odredište je udaljeno %1$s jardi</item>
+    </plurals>
+    <plurals name="MIDTRIP_UGC_VOTE_REPORTS_COUNT_TEXT">
+        <item quantity="one">%1$d prijava</item>
+        <item quantity="few">%1$d prijave</item>
+        <item quantity="other">%1$d prijava</item>
+    </plurals>
+    <plurals name="TRANSIT_NUM_STOPS">
+        <item quantity="one">%d stanica</item>
+        <item quantity="few">%d stanice</item>
+        <item quantity="other">%d stanica</item>
+    </plurals>
+    <plurals name="TRANSIT_PLUS_NUMBER_OF_ALERTS_TITLE">
+        <item quantity="one">+%d obaveštenje</item>
+        <item quantity="few">+%d obaveštenja</item>
+        <item quantity="other">+%d obaveštenja</item>
+    </plurals>
+    <plurals name="TRANSIT_PLUS_NUMBER_OF_ALERTS_TITLE_CONTENT_DESCRIPTION">
+        <item quantity="one">i još %d obaveštenje</item>
+        <item quantity="few">i još %d obaveštenja</item>
+        <item quantity="other">i još %d obaveštenja</item>
+    </plurals>
+    <plurals name="TRANSIT_PLUS_NUMBER_OF_INFORMATION_ITEMS_TITLE">
+        <item quantity="one">+%d</item>
+        <item quantity="few">+%d</item>
+        <item quantity="other">+%d</item>
+    </plurals>
+    <plurals name="TRANSIT_PLUS_NUMBER_OF_INFORMATION_ITEMS_TITLE_CONTENT_DESCRIPTION">
+        <item quantity="one">i još %d</item>
+        <item quantity="few">i još %d</item>
+        <item quantity="other">i još %d</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d novo obaveštenje</item>
+        <item quantity="few">%d nova obaveštenja</item>
+        <item quantity="other">%d novih obaveštenja</item>
+    </plurals>
+</resources>

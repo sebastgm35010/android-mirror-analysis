@@ -1,0 +1,32 @@
+[
+  {
+    "channel": 1,
+    "channelName": "_Full",
+    "modules": {
+      "music": true,
+      "mapbox": true,
+      "talkie": true,
+      "google_play": false
+    }
+  },
+  {
+    "channel": 2,
+    "channelName": "_motofun",
+    "modules": {
+      "music": true,
+      "mapbox": true,
+      "talkie": true,
+      "google_play": true
+    }
+  },
+  {
+    "channel": 3,
+    "channelName": "_motoEasyride",
+    "modules": {
+      "music": true,
+      "mapbox": true,
+      "talkie": true,
+      "google_play": true
+    }
+  }
+]

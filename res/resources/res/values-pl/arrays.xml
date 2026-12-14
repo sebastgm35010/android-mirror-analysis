@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>płn.</item>
+        <item>płn.-wsch.</item>
+        <item>wsch.</item>
+        <item>płd.-wsch.</item>
+        <item>płd.</item>
+        <item>płd.-zach.</item>
+        <item>zach.</item>
+        <item>płn.-zach.</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>północ</item>
+        <item>północny wschód</item>
+        <item>wschód</item>
+        <item>południowy wschód</item>
+        <item>południe</item>
+        <item>południowy zachód</item>
+        <item>zachód</item>
+        <item>północny zachód</item>
+    </array>
+</resources>

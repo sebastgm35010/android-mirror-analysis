@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>ဒီဂရီ စင်တီဂရိတ်</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>4G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>မြောက်</item>
+        <item>NE(အရှေ့မြောက်)</item>
+        <item>အရှေ့</item>
+        <item>SE(အရှေ့တောင်)</item>
+        <item>တောင်</item>
+        <item>SW(အနောက်တောင်)</item>
+        <item>အနောက်</item>
+        <item>NW(အနောက်မြောက်)</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>မြောက်ဘက်</item>
+        <item>အရှေ့မြောက်</item>
+        <item>အရှေ့</item>
+        <item>အရှေ့တောင်</item>
+        <item>တောင်ဘက်</item>
+        <item>အနောက်တောင်</item>
+        <item>အနောက်ဘက်</item>
+        <item>အနောက်မြောက်</item>
+    </array>
+</resources>

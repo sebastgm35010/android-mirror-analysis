@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>ઉ</item>
+        <item>ઉપૂ</item>
+        <item>પૂ</item>
+        <item>દપૂ</item>
+        <item>દ</item>
+        <item>દપ</item>
+        <item>પ</item>
+        <item>ઉપ</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>ઉત્તર</item>
+        <item>ઉત્તરપૂર્વ</item>
+        <item>પૂર્વ</item>
+        <item>દક્ષિણપૂર્વ</item>
+        <item>દક્ષિણ</item>
+        <item>દક્ષિણપશ્ચિમ</item>
+        <item>પશ્ચિમ</item>
+        <item>ઉત્તરપશ્ચિમ</item>
+    </array>
+</resources>

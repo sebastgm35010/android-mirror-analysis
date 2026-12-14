@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>Пн</item>
+        <item>ПнС</item>
+        <item>Сх</item>
+        <item>ПдС</item>
+        <item>Пд</item>
+        <item>ПдЗ</item>
+        <item>Зх</item>
+        <item>ПнЗ</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>північ</item>
+        <item>північний схід</item>
+        <item>схід</item>
+        <item>південний схід</item>
+        <item>південь</item>
+        <item>південний захід</item>
+        <item>захід</item>
+        <item>північний захід</item>
+    </array>
+</resources>

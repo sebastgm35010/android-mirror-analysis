@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>북</item>
+        <item>북동</item>
+        <item>동</item>
+        <item>남동</item>
+        <item>남</item>
+        <item>남서</item>
+        <item>서</item>
+        <item>북서</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>북쪽</item>
+        <item>북동쪽</item>
+        <item>동쪽</item>
+        <item>남동쪽</item>
+        <item>남쪽</item>
+        <item>남서쪽</item>
+        <item>서쪽</item>
+        <item>북서쪽</item>
+    </array>
+</resources>

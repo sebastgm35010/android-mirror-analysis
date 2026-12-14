@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>А</item>
+        <item>Б</item>
+        <item>В</item>
+        <item>Г</item>
+        <item>Д</item>
+        <item>Е</item>
+        <item>Ж</item>
+        <item>З</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>С</item>
+        <item>СИ</item>
+        <item>И</item>
+        <item>ЮИ</item>
+        <item>Ю</item>
+        <item>ЮЗ</item>
+        <item>З</item>
+        <item>СЗ</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>север</item>
+        <item>североизток</item>
+        <item>изток</item>
+        <item>югоизток</item>
+        <item>юг</item>
+        <item>югозапад</item>
+        <item>запад</item>
+        <item>северозапад</item>
+    </array>
+</resources>

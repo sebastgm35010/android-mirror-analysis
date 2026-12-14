@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/view_clear_edit_text_0"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <EditText
+        android:textSize="@dimen/sp_15"
+        android:ellipsize="end"
+        android:gravity="center_vertical"
+        android:id="@+id/edt_input"
+        android:tag="binding_1"
+        android:background="@null"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:lines="1"
+        android:imeOptions="flagNoExtractUi|actionDone"
+        android:textCursorDrawable="@drawable/color_cursor"
+        android:paddingStart="@dimen/dp_14"/>
+    <ImageView
+        android:id="@+id/iv_clear"
+        android:tag="binding_2"
+        android:layout_width="@dimen/dp_36"
+        android:layout_height="@dimen/dp_36"
+        android:scaleType="fitCenter"
+        android:paddingStart="@dimen/dp_8"
+        android:paddingEnd="@dimen/dp_8"
+        app:layout_constraintBottom_toBottomOf="@+id/edt_input"
+        app:layout_constraintEnd_toEndOf="@+id/edt_input"
+        app:layout_constraintTop_toTopOf="@+id/edt_input"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

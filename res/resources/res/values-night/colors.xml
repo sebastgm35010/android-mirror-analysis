@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorOnSurface">#212121</color>
+    <color name="colorPrimary">#212121</color>
+    <color name="mapbox_speed_info_background_color">#ffffff</color>
+    <color name="mapbox_speed_limit_view_vienna_border">#ee0000</color>
+    <color name="mod_daynight_white">@color/mod_google_grey900</color>
+    <color name="shadow_background_end">#00000000</color>
+    <color name="shadow_background_start">#99000000</color>
+    <color name="transit_line_span_default_stroke">@color/mod_grey200_alpha38</color>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>H</item>
+        <item>HS</item>
+        <item>S</item>
+        <item>TS</item>
+        <item>T</item>
+        <item>TK</item>
+        <item>K</item>
+        <item>HK</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>hilaga</item>
+        <item>hilagang-silangan</item>
+        <item>silangan</item>
+        <item>timog-silangan</item>
+        <item>timog</item>
+        <item>timog-kanluran</item>
+        <item>kanluran</item>
+        <item>hilagang-kanluran</item>
+    </array>
+</resources>

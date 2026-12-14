@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textAppearance="@style/MapboxSearchSdk.Text.BoldHeader"
+    android:gravity="start|center_vertical"
+    android:id="@+id/history_item"
+    android:paddingLeft="@dimen/mapbox_search_sdk_primary_layout_offset"
+    android:paddingRight="@dimen/mapbox_search_sdk_primary_layout_offset"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="@dimen/mapbox_search_sdk_primary_layout_offset"
+    android:text="@string/mapbox_search_sdk_search_result_view_recent_searches_title"
+    android:maxLines="1"
+    android:textAlignment="viewStart"
+    android:paddingHorizontal="@dimen/mapbox_search_sdk_primary_layout_offset"/>

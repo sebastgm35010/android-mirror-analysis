@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>U</item>
+        <item>TL</item>
+        <item>T</item>
+        <item>TENG</item>
+        <item>S</item>
+        <item>BD</item>
+        <item>B</item>
+        <item>BL</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>utara</item>
+        <item>timur laut</item>
+        <item>timur</item>
+        <item>tenggara</item>
+        <item>selatan</item>
+        <item>barat daya</item>
+        <item>barat</item>
+        <item>barat laut</item>
+    </array>
+</resources>

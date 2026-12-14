@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>නැ</item>
+        <item>සි</item>
+        <item>G</item>
+        <item>පැය</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>උ</item>
+        <item>ඊ</item>
+        <item>නැ</item>
+        <item>ගී</item>
+        <item>ද</item>
+        <item>නි</item>
+        <item>බ</item>
+        <item>ව</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>උතුර</item>
+        <item>ඊශාන</item>
+        <item>නැඟෙනහිර</item>
+        <item>ගිනිකොන</item>
+        <item>දකුණ</item>
+        <item>නිරිත</item>
+        <item>බස්නාහිර</item>
+        <item>වයඹ</item>
+    </array>
+</resources>

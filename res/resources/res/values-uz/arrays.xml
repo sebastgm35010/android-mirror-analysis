@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>shimol</item>
+        <item>shimoli-sharq</item>
+        <item>sharq</item>
+        <item>janubi-sharq</item>
+        <item>janub</item>
+        <item>janubi-g‘arb</item>
+        <item>g‘arb</item>
+        <item>shimoli-g‘arb</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>shimol</item>
+        <item>shimoli-sharq</item>
+        <item>sharq</item>
+        <item>janubi-sharq</item>
+        <item>janub</item>
+        <item>janubi-g‘arb</item>
+        <item>g‘arb</item>
+        <item>shimoli-g‘arb</item>
+    </array>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="40dp"
+    android:width="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+    <group
+        android:translateX="-492"
+        android:translateY="-590">
+        <group
+            android:translateX="492"
+            android:translateY="590">
+            <path
+                android:fillColor="#d8d8d8"
+                android:pathData="M 0 0 H 40 V 40 H 0 V 0 Z"
+                android:strokeWidth="1"
+                android:strokeAlpha="0"
+                android:fillAlpha="0"
+                android:fillType="evenOdd"/>
+            <path
+                android:fillColor="#ffffff"
+                android:pathData="M19.7580479,0.595701793 C19.9997059,0.462075325 20.303934,0.549652168 20.4375605,0.791310146 L20.4375605,0.791310146 L26.03132,10.9074522 C29.0240035,12.862739 31,16.2312559 31,20.0588235 C31,26.1014684 26.0751322,31 20,31 C13.9248678,31 9,26.1014684 9,20.0588235 C9,16.2312559 10.9759965,12.862739 13.96868,10.9074522 L19.5624395,0.791310146 C19.6079486,0.709008797 19.6757465,0.641210899 19.7580479,0.595701793 Z"
+                android:strokeWidth="1"
+                android:fillType="evenOdd"/>
+            <path
+                android:fillColor="#0069e2"
+                android:pathData="M19.7465653,4.55543592 C19.9846063,4.41546779 20.2910433,4.49497159 20.4310114,4.73301262 L20.4310114,4.73301262 L23.4870827,9.92791368 C22.3931359,9.55789165 21.2201992,9.35714286 20,9.35714286 C18.7799189,9.35714286 17.6070911,9.55785281 16.5132349,9.92780628 L19.5689886,4.73301262 C19.6121098,4.6596772 19.6732299,4.59855714 19.7465653,4.55543592 Z"
+                android:strokeWidth="1"
+                android:fillType="evenOdd"/>
+            <path
+                android:fillColor="#ffffff"
+                android:pathData="M 20 11 C 24.9705627485 11 29 15.0294372515 29 20 C 29 24.9705627485 24.9705627485 29 20 29 C 15.0294372515 29 11 24.9705627485 11 20 C 11 15.0294372515 15.0294372515 11 20 11 Z"
+                android:strokeWidth="1"
+                android:fillType="evenOdd"/>
+        </group>
+    </group>
+</vector>

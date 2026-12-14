@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_gravity="center"
+        android:id="@+id/container"
+        android:paddingTop="@dimen/mapbox_extendableButton_paddingStart"
+        android:paddingBottom="@dimen/mapbox_extendableButton_paddingStart"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/mapbox_extendableButton_paddingStart">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iconImage"
+            android:layout_width="@dimen/mapbox_extendableButton_iconSize"
+            android:layout_height="@dimen/mapbox_extendableButton_iconSize"
+            android:src="@drawable/mapbox_ic_camera_overview"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginLeft="@dimen/mapbox_extendableButton_paddingStart"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/iconImage"
+            app:layout_constraintTop_toTopOf="parent"/>
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textColor="@color/colorOnSurface"
+            android:id="@+id/buttonText"
+            android:paddingLeft="@dimen/mapbox_extendableButton_spacing"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:maxLines="1"
+            app:layout_constraintBottom_toBottomOf="@+id/iconImage"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/iconImage"
+            app:layout_constraintTop_toTopOf="@+id/iconImage"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

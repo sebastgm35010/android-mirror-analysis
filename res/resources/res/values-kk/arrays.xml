@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>Ж</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>С</item>
+        <item>СШ</item>
+        <item>Ш</item>
+        <item>ОШ</item>
+        <item>О</item>
+        <item>ОБ</item>
+        <item>Б</item>
+        <item>СБ</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>солтүстік</item>
+        <item>солтүстік-шығыс</item>
+        <item>шығыс</item>
+        <item>оңтүстік-шығыс</item>
+        <item>оңтүстік</item>
+        <item>оңтүстік-батыс</item>
+        <item>батыс</item>
+        <item>солтүстік-батыс</item>
+    </array>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>Kas</item>
+        <item>NE</item>
+        <item>Mash</item>
+        <item>SE</item>
+        <item>Kus</item>
+        <item>SW</item>
+        <item>U</item>
+        <item>NW</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>kaskazini</item>
+        <item>kaskazini mashariki</item>
+        <item>mashariki</item>
+        <item>kusini mashariki</item>
+        <item>kusini</item>
+        <item>kusini magharibi</item>
+        <item>magharibi</item>
+        <item>kaskazini magharibi</item>
+    </array>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="maps_compass_directions">
+        <item>Пн</item>
+        <item>ПнУ</item>
+        <item>У</item>
+        <item>ПдУ</item>
+        <item>Пд</item>
+        <item>ПдЗ</item>
+        <item>З</item>
+        <item>ПнЗ</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>поўнач</item>
+        <item>паўночны ўсход</item>
+        <item>усход</item>
+        <item>паўднёвы ўсход</item>
+        <item>поўдзень</item>
+        <item>паўднёвы захад</item>
+        <item>захад</item>
+        <item>паўночны захад</item>
+    </array>
+</resources>

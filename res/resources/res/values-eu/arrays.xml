@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="maps_compass_directions">
+        <item>I</item>
+        <item>IE</item>
+        <item>E</item>
+        <item>HE</item>
+        <item>H</item>
+        <item>HM</item>
+        <item>M</item>
+        <item>IM</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>iparraldea</item>
+        <item>ipar-ekialdea</item>
+        <item>ekialdea</item>
+        <item>hego-ekialdea</item>
+        <item>hegoaldea</item>
+        <item>hego-mendebaldea</item>
+        <item>mendebaldea</item>
+        <item>ipar-mendebaldea</item>
+    </array>
+</resources>

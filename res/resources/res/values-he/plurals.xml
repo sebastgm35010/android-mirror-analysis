@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="mapbox_number_of_days">
+        <item quantity="one">ימים</item>
+        <item quantity="two">ימים</item>
+        <item quantity="many">ימים</item>
+        <item quantity="other">ימים</item>
+    </plurals>
+</resources>

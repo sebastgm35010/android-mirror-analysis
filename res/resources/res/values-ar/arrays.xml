@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>أ</item>
+        <item>ب</item>
+        <item>ج</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>شمالاً</item>
+        <item>شمال شرق</item>
+        <item>شرقًا</item>
+        <item>جنوب شرق</item>
+        <item>جنوبًا</item>
+        <item>جنوب غرب</item>
+        <item>غربًا</item>
+        <item>شمال غرب</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>شمالاً</item>
+        <item>شمال شرق</item>
+        <item>شرقًا</item>
+        <item>جنوب شرق</item>
+        <item>جنوبًا</item>
+        <item>جنوب غرب</item>
+        <item>غربًا</item>
+        <item>شمال غرب</item>
+    </array>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>V profilu vaše strani na kartici »Vizitka« se bo prikazala kljukica</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>V</item>
+        <item>F</item>
+        <item>G</item>
+        <item>Z</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>S</item>
+        <item>SV</item>
+        <item>V</item>
+        <item>JV</item>
+        <item>J</item>
+        <item>JZ</item>
+        <item>Z</item>
+        <item>SZ</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>sever</item>
+        <item>severovzhod</item>
+        <item>vzhod</item>
+        <item>jugovzhod</item>
+        <item>jug</item>
+        <item>jugozahod</item>
+        <item>zahod</item>
+        <item>severozahod</item>
+    </array>
+</resources>

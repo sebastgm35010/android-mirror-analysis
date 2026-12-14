@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>C</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>Şm</item>
+        <item>ŞmŞ</item>
+        <item>Ş</item>
+        <item>CŞ</item>
+        <item>C</item>
+        <item>CQ</item>
+        <item>Q</item>
+        <item>ŞmQ</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>şimal</item>
+        <item>şimal-şərq</item>
+        <item>şərq</item>
+        <item>cənub-şərq</item>
+        <item>cənub</item>
+        <item>cənub-qərb</item>
+        <item>qərb</item>
+        <item>şimal-qərb</item>
+    </array>
+</resources>

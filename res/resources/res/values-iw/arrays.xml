@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>א</item>
+        <item>ב</item>
+        <item>ג\'</item>
+        <item>ד</item>
+        <item>ה\'</item>
+        <item>ו\'</item>
+        <item>ז\'</item>
+        <item>ח\'</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>צ</item>
+        <item>צפ\'-מז\'</item>
+        <item>מז\'</item>
+        <item>דר\'-מז\'</item>
+        <item>ד</item>
+        <item>דר\'-מע\'</item>
+        <item>מע\'</item>
+        <item>צפ\'-מע\'</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>צפון</item>
+        <item>צפון-מזרח</item>
+        <item>מזרח</item>
+        <item>דרום-מזרח</item>
+        <item>דרום</item>
+        <item>דרום-מערב</item>
+        <item>מערב</item>
+        <item>צפון-מערב</item>
+    </array>
+</resources>

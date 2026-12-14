@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>P</item>
+        <item>Koillinen</item>
+        <item>I</item>
+        <item>Kaakko</item>
+        <item>E</item>
+        <item>Lounas</item>
+        <item>L</item>
+        <item>Luode</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>pohjoiseen</item>
+        <item>koilliseen</item>
+        <item>itään</item>
+        <item>kaakkoon</item>
+        <item>etelään</item>
+        <item>lounaaseen</item>
+        <item>länteen</item>
+        <item>luoteeseen</item>
+    </array>
+</resources>

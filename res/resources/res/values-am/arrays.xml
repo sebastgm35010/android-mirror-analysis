@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="CALLOUT_ALPHABETIC_LABELS">
+        <item>ሀ</item>
+        <item>ለ</item>
+        <item>ሐ</item>
+        <item>መ</item>
+        <item>ሰ</item>
+        <item>አ</item>
+        <item>ሸ</item>
+        <item>ምቶች</item>
+    </array>
+    <array name="maps_compass_directions">
+        <item>ሰ</item>
+        <item>ሰም</item>
+        <item>ም</item>
+        <item>ደም</item>
+        <item>ደ</item>
+        <item>ደምዕ</item>
+        <item>ምዕ</item>
+        <item>ሰምዕ</item>
+    </array>
+    <array name="maps_full_compass_directions">
+        <item>ሰሜን</item>
+        <item>ሰሜንምስራቅ</item>
+        <item>ምስራቅ</item>
+        <item>ደቡብምስራቅ</item>
+        <item>ደቡብ</item>
+        <item>ደቡብምዕራብ</item>
+        <item>ምዕራብ</item>
+        <item>ሰሜንምዕራብ</item>
+    </array>
+</resources>

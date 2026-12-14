@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/roadNameShieldIcon"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="16dp"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="16sp"
+        android:textColor="@color/colorOnSurface"
+        android:ellipsize="end"
+        android:gravity="center_vertical"
+        android:id="@+id/roadNameLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:maxLines="1"
+        android:textAllCaps="false"/>
+</merge>
