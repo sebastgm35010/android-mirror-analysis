@@ -1,0 +1,24 @@
+package kotlin.reflect.jvm.internal.impl.load.java;
+
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.reflect.jvm.internal.impl.load.java.descriptors.JavaClassDescriptor;
+
+/* JADX INFO: loaded from: classes7.dex */
+public interface JavaClassesTracker {
+
+    public static final class Default implements JavaClassesTracker {
+
+        /* JADX INFO: renamed from: a, reason: collision with root package name */
+        public static final Default f50165a = new Default();
+
+        private Default() {
+        }
+
+        @Override // kotlin.reflect.jvm.internal.impl.load.java.JavaClassesTracker
+        public void a(JavaClassDescriptor classDescriptor) {
+            Intrinsics.j(classDescriptor, "classDescriptor");
+        }
+    }
+
+    void a(JavaClassDescriptor javaClassDescriptor);
+}

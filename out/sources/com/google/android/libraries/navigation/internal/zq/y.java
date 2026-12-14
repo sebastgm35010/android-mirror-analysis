@@ -1,0 +1,64 @@
+package com.google.android.libraries.navigation.internal.zq;
+
+import com.google.android.libraries.navigation.internal.adh.bc;
+import com.google.android.libraries.navigation.internal.adh.bi;
+import com.google.android.libraries.navigation.internal.adh.cz;
+import com.google.android.libraries.navigation.internal.adh.dg;
+import com.google.android.libraries.navigation.internal.adh.dk;
+
+/* JADX INFO: loaded from: classes4.dex */
+public final class y extends bi implements cz {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public static final y f42694a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    private static volatile dg f42695b;
+
+    static {
+        y yVar = new y();
+        f42694a = yVar;
+        bi.E(y.class, yVar);
+    }
+
+    private y() {
+    }
+
+    @Override // com.google.android.libraries.navigation.internal.adh.bi
+    protected final Object a(int i7, Object obj) {
+        int i8 = i7 - 1;
+        if (i8 == 0) {
+            return (byte) 1;
+        }
+        if (i8 == 2) {
+            return new dk(f42694a, "\u0001\u0000", null);
+        }
+        if (i8 == 3) {
+            return new y();
+        }
+        if (i8 == 4) {
+            return new x();
+        }
+        if (i8 == 5) {
+            return f42694a;
+        }
+        if (i8 != 6) {
+            return null;
+        }
+        dg bcVar = f42695b;
+        if (bcVar == null) {
+            synchronized (y.class) {
+                try {
+                    bcVar = f42695b;
+                    if (bcVar == null) {
+                        bcVar = new bc(f42694a);
+                        f42695b = bcVar;
+                    }
+                } catch (Throwable th) {
+                    throw th;
+                }
+            }
+        }
+        return bcVar;
+    }
+}

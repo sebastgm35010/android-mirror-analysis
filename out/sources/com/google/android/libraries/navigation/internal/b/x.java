@@ -1,0 +1,6 @@
+package com.google.android.libraries.navigation.internal.b;
+
+/* JADX INFO: loaded from: classes4.dex */
+public interface x {
+    void a(ad adVar);
+}

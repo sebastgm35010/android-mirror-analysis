@@ -1,0 +1,8 @@
+package com.google.android.libraries.navigation.internal.aef;
+
+/* JADX INFO: loaded from: classes4.dex */
+final class hg {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    static final com.google.android.libraries.navigation.internal.adh.cr f17082a = new com.google.android.libraries.navigation.internal.adh.cr(com.google.android.libraries.navigation.internal.adh.es.f15287e, 0, com.google.android.libraries.navigation.internal.adh.es.f15293k, hr.f17136a);
+}

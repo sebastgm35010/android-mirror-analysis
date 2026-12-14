@@ -1,0 +1,5 @@
+package com.google.android.libraries.navigation.internal.uk;
+
+/* JADX INFO: loaded from: classes4.dex */
+public interface g {
+}

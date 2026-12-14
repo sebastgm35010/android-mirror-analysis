@@ -1,0 +1,10 @@
+package com.google.android.libraries.navigation.internal.ys;
+
+import com.google.android.libraries.navigation.internal.adh.cz;
+
+/* JADX INFO: loaded from: classes4.dex */
+public final class bd extends com.google.android.libraries.navigation.internal.adh.bb implements cz {
+    public bd() {
+        super(bg.f40736a);
+    }
+}

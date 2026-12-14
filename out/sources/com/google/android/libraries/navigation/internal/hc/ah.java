@@ -1,0 +1,23 @@
+package com.google.android.libraries.navigation.internal.hc;
+
+import java.util.concurrent.Executor;
+
+/* JADX INFO: loaded from: classes4.dex */
+public final class ah implements com.google.android.libraries.navigation.internal.gs.g {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    final com.google.android.libraries.navigation.internal.gt.e f25754a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    private final com.google.android.libraries.navigation.internal.aei.a f25755b;
+
+    public ah(ag agVar) {
+        this.f25755b = agVar.f25751a;
+        this.f25754a = new com.google.android.libraries.navigation.internal.gt.e(agVar.f25752b);
+    }
+
+    @Override // com.google.android.libraries.navigation.internal.gs.g
+    public final /* bridge */ /* synthetic */ com.google.android.libraries.navigation.internal.gs.b a(Object obj, com.google.android.libraries.navigation.internal.gs.e eVar, Executor executor) {
+        return ((com.google.android.libraries.navigation.internal.gs.d) this.f25755b.a()).a((com.google.android.libraries.navigation.internal.aeg.af) obj, this.f25754a, eVar, executor);
+    }
+}

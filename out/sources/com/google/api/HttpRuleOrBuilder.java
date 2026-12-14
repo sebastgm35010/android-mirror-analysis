@@ -1,0 +1,42 @@
+package com.google.api;
+
+import com.google.protobuf.ByteString;
+import com.google.protobuf.MessageLiteOrBuilder;
+import java.util.List;
+
+/* JADX INFO: loaded from: classes5.dex */
+public interface HttpRuleOrBuilder extends MessageLiteOrBuilder {
+    HttpRule getAdditionalBindings(int i7);
+
+    int getAdditionalBindingsCount();
+
+    List<HttpRule> getAdditionalBindingsList();
+
+    String getBody();
+
+    ByteString getBodyBytes();
+
+    CustomHttpPattern getCustom();
+
+    String getDelete();
+
+    ByteString getDeleteBytes();
+
+    String getGet();
+
+    ByteString getGetBytes();
+
+    String getPatch();
+
+    ByteString getPatchBytes();
+
+    HttpRule.PatternCase getPatternCase();
+
+    String getPost();
+
+    ByteString getPostBytes();
+
+    String getPut();
+
+    ByteString getPutBytes();
+}

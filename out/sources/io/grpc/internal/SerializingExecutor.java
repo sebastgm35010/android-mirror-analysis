@@ -1,0 +1,136 @@
+package io.grpc.internal;
+
+import com.google.common.base.Preconditions;
+import java.util.Queue;
+import java.util.concurrent.ConcurrentLinkedQueue;
+import java.util.concurrent.Executor;
+import java.util.concurrent.atomic.AtomicIntegerFieldUpdater;
+import java.util.logging.Level;
+import java.util.logging.Logger;
+import javax.annotation.Nullable;
+
+/* JADX INFO: loaded from: classes7.dex */
+public final class SerializingExecutor implements Executor, Runnable {
+    private static final int RUNNING = -1;
+    private static final int STOPPED = 0;
+    private final Executor executor;
+    private final Queue<Runnable> runQueue = new ConcurrentLinkedQueue();
+    private volatile int runState = 0;
+    private static final Logger log = Logger.getLogger(SerializingExecutor.class.getName());
+    private static final AtomicHelper atomicHelper = getAtomicHelper();
+
+    private static abstract class AtomicHelper {
+        private AtomicHelper() {
+        }
+
+        public abstract boolean runStateCompareAndSet(SerializingExecutor serializingExecutor, int i7, int i8);
+
+        public abstract void runStateSet(SerializingExecutor serializingExecutor, int i7);
+    }
+
+    private static final class FieldUpdaterAtomicHelper extends AtomicHelper {
+        private final AtomicIntegerFieldUpdater<SerializingExecutor> runStateUpdater;
+
+        @Override // io.grpc.internal.SerializingExecutor.AtomicHelper
+        public boolean runStateCompareAndSet(SerializingExecutor serializingExecutor, int i7, int i8) {
+            return this.runStateUpdater.compareAndSet(serializingExecutor, i7, i8);
+        }
+
+        @Override // io.grpc.internal.SerializingExecutor.AtomicHelper
+        public void runStateSet(SerializingExecutor serializingExecutor, int i7) {
+            this.runStateUpdater.set(serializingExecutor, i7);
+        }
+
+        private FieldUpdaterAtomicHelper(AtomicIntegerFieldUpdater<SerializingExecutor> atomicIntegerFieldUpdater) {
+            super();
+            this.runStateUpdater = atomicIntegerFieldUpdater;
+        }
+    }
+
+    private static final class SynchronizedAtomicHelper extends AtomicHelper {
+        private SynchronizedAtomicHelper() {
+            super();
+        }
+
+        @Override // io.grpc.internal.SerializingExecutor.AtomicHelper
+        public boolean runStateCompareAndSet(SerializingExecutor serializingExecutor, int i7, int i8) {
+            synchronized (serializingExecutor) {
+                try {
+                    if (serializingExecutor.runState != i7) {
+                        return false;
+                    }
+                    serializingExecutor.runState = i8;
+                    return true;
+                } catch (Throwable th) {
+                    throw th;
+                }
+            }
+        }
+
+        @Override // io.grpc.internal.SerializingExecutor.AtomicHelper
+        public void runStateSet(SerializingExecutor serializingExecutor, int i7) {
+            synchronized (serializingExecutor) {
+                serializingExecutor.runState = i7;
+            }
+        }
+    }
+
+    public SerializingExecutor(Executor executor) {
+        Preconditions.checkNotNull(executor, "'executor' must not be null.");
+        this.executor = executor;
+    }
+
+    private static AtomicHelper getAtomicHelper() {
+        try {
+            return new FieldUpdaterAtomicHelper(AtomicIntegerFieldUpdater.newUpdater(SerializingExecutor.class, "runState"));
+        } catch (Throwable th) {
+            log.log(Level.SEVERE, "FieldUpdaterAtomicHelper failed", th);
+            return new SynchronizedAtomicHelper();
+        }
+    }
+
+    private void schedule(@Nullable Runnable runnable) {
+        if (atomicHelper.runStateCompareAndSet(this, 0, -1)) {
+            try {
+                this.executor.execute(this);
+            } catch (Throwable th) {
+                if (runnable != null) {
+                    this.runQueue.remove(runnable);
+                }
+                atomicHelper.runStateSet(this, 0);
+                throw th;
+            }
+        }
+    }
+
+    @Override // java.util.concurrent.Executor
+    public void execute(Runnable runnable) {
+        this.runQueue.add((Runnable) Preconditions.checkNotNull(runnable, "'r' must not be null."));
+        schedule(runnable);
+    }
+
+    @Override // java.lang.Runnable
+    public void run() {
+        while (true) {
+            try {
+                Runnable runnablePoll = this.runQueue.poll();
+                if (runnablePoll == null) {
+                    break;
+                }
+                try {
+                    runnablePoll.run();
+                } catch (RuntimeException e7) {
+                    log.log(Level.SEVERE, "Exception while executing runnable " + runnablePoll, (Throwable) e7);
+                }
+            } catch (Throwable th) {
+                atomicHelper.runStateSet(this, 0);
+                throw th;
+            }
+        }
+        atomicHelper.runStateSet(this, 0);
+        if (this.runQueue.isEmpty()) {
+            return;
+        }
+        schedule(null);
+    }
+}
